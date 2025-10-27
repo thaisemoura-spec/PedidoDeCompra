@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Fornecedor</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        h1 { color: #333; }
+        form { max-width: 400px; }
+        label { display: block; margin-top: 10px; }
+        input { width: 100%; padding: 8px; margin-top: 4px; }
+        button { margin-top: 15px; padding: 10px 20px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Cadastro de Fornecedor</h1>
+    <form>
+        <label>Nome do Fornecedor:</label>
+        <input type="text" name="nome" placeholder="Ex: Distribuidora ABC">
+
+        <label>CNPJ:</label>
+        <input type="text" name="cnpj" placeholder="Ex: 12.345.678/0001-99">
+
+        <label>Telefone:</label>
+        <input type="tel" name="telefone" placeholder="Ex: (48) 99999-9999">
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Ex: contato@abc.com.br">
+
+        <button type="submit">Salvar Fornecedor</button>
+    </form>
+</body>
+</html>
