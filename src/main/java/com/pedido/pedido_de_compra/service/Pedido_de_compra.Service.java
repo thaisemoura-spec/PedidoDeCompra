@@ -1,4 +1,4 @@
-package pedido_de_compra.service; // deixa igual ao teu pacote!
+package pedido_de_compra.service; 
 
 import java.util.List;
 import pedido_de_compra.model.PedidoCompra;
